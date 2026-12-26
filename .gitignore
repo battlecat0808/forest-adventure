@@ -1,0 +1,25 @@
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Local game save data
+python_game/save_data.json
+save_data.json
+
+# Presentations, posters & local archives
+*.pptx
+*.zip
+posters/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
